@@ -32,7 +32,7 @@ Options:
 ```
 
 ### Updating a Plugin
-You can update an existing plugin by using it's ```Source URL``` or you can all plugins by passing ```all```.
+You can update an existing plugin by using it's ```Source URL``` or you can update all plugins by passing ```all```.
 
 #### Updating a Specific Plugin
 ```
